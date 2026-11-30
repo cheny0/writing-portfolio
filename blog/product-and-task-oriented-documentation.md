@@ -7,6 +7,10 @@ subtitle: "Explore how product characteristics, user goals, and content models s
 
 # How Stripe and GitHub approach product and task-oriented documentation
 
+> **AI-assisted content**
+>
+> This article was researched and drafted with AI assistance.
+
 Developer documentation needs to help users discover relevant capabilities, understand how they work, and accomplish their goals. But how should it be organized when products differ in purpose, complexity, and the way users interact with them?
 
 Stripe and GitHub offer two interesting examples. Stripe connects users' established business requirements with the payment capabilities needed to support them. GitHub, on the other hand, provides an interconnected ecosystem of development tools, where users need to understand both individual features and how they work together.
@@ -271,9 +275,3 @@ The comparison offers several practical lessons:
 - [GitHub Docs style guide and content model](https://docs.github.com/en/contributing/style-guide-and-content-model)
 - [Content design principles](https://docs.github.com/en/contributing/writing-for-github-docs/content-design-principles)
 - [Best practices for GitHub Docs](https://docs.github.com/en/contributing/writing-for-github-docs/best-practices-for-github-docs)
-
----
-
-**AI-assisted content**
-
-This article was researched and drafted with AI assistance.
