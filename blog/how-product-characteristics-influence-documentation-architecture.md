@@ -1,6 +1,6 @@
 ---
 title: "How product characteristics influence documentation architecture"
-description: "A comparison of how Stripe and GitHub structure developer documentation and how product characteristics influence information architecture."
+description: "A framework for thinking about documentation architecture."
 slug: "how-product-characteristics-influence-documentation-architecture"
 ---
 
