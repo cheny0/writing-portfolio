@@ -1,11 +1,10 @@
 ---
-title: "How Stripe and GitHub approach product and task-oriented documentation"
+title: "Product-based vs. task-based: two approaches to developer documentation"
 description: "A comparison of how Stripe and GitHub structure developer documentation and how product characteristics influence information architecture."
-slug: "product-and-task-oriented-documentation"
-subtitle: "Explore how product characteristics, user goals, and content models shape large-scale developer documentation."
+slug: "product-based-vs-task-based"
 ---
 
-# How Stripe and GitHub approach product and task-oriented documentation
+# Product-based vs. task-based: two approaches to developer documentation
 
 > **AI-assisted content**
 >
@@ -13,21 +12,19 @@ subtitle: "Explore how product characteristics, user goals, and content models s
 
 Developer documentation needs to help users discover relevant capabilities, understand how they work, and accomplish their goals. But how should it be organized when products differ in purpose, complexity, and the way users interact with them?
 
-Stripe and GitHub offer two interesting examples. Stripe connects users' established business requirements with the payment capabilities needed to support them. GitHub, on the other hand, provides an interconnected ecosystem of development tools, where users need to understand both individual features and how they work together.
+Stripe and GitHub offer two interesting examples. Stripe connects an established business requirement with the payment capabilities that serve it. GitHub is an interconnected set of development tools, and its users have to understand both the individual features and how they combine.
 
-Their documentation reflects these differences. By comparing their approaches to navigation, information architecture, and content models, we can explore how product characteristics influence documentation design and why different products may require different organizational approaches.
+Their documentation reflects the difference. By comparing their approaches to navigation, information architecture, and content models, we can explore how product characteristics influence documentation design and why different products may require different organizational approaches.
 
-## Stripe: Connecting business goals with product capabilities
+## Stripe: connecting business goals with product capabilities
 
-Stripe provides payment infrastructure that businesses integrate into their existing operations. Users typically approach its documentation with established business requirements, such as accepting payments, managing subscriptions, or handling refunds.
-
-They may know what they want to accomplish without knowing which Stripe product or API they need.
+Stripe provides payment infrastructure that businesses fold into their existing operations. Users come to its documentation with an established business requirement, such as accepting payments, managing subscriptions, or handling refunds. Users often know what they want to accomplish without knowing which Stripe product or API they need. 
 
 Stripe's documentation supports two discovery paths.
 
 ### Start with a use case
 
-The **Get started** section presents common goals, including:
+The **Get started** section lists common goals:
 
 - Accept payments online.
 - Collect payments with invoices.
@@ -36,11 +33,11 @@ The **Get started** section presents common goals, including:
 - Offer usage-based pricing.
 - Set up a customer portal.
 
-Users can start with their business requirements rather than learning Stripe's product structure first.
+Users can begin with the business requirement without first learning Stripe's product structure.
 
 ### Explore by product
 
-The **Browse by product** section provides another entry point, with categories such as:
+The **Browse by product** section offers a second entry point, with categories such as:
 
 - Payments
 - Revenue
@@ -50,9 +47,9 @@ The **Browse by product** section provides another entry point, with categories 
 - Money management
 - Prebuilt components
 
-This approach helps users who already know which capabilities they want to explore.
+That path serves users who already know which capability they want to explore.
 
-Together, these two navigation paths support different information needs: use-case-based navigation helps users identify solutions, while product-based navigation helps them discover available capabilities.
+The two paths cover different needs: use-case navigation helps someone work out which solution fits, and product navigation helps someone see what is available.
 
 ### Supporting the integration journey
 
@@ -67,17 +64,15 @@ These resources support users from initial solution discovery through implementa
 
 **The underlying principle:** Stripe connects users' existing business goals with the product capabilities and technical resources needed to achieve them.
 
-## GitHub: Organizing an interconnected product ecosystem
+## GitHub: organizing an interconnected product ecosystem
 
-GitHub supports software development and collaboration through tools for repository hosting, code review, issue tracking, project management, automation, security, and AI-assisted development.
+GitHub supports software development and collaboration through repository hosting, code review, issue tracking, project management, automation, security, and AI-assisted development.
 
-Unlike products that primarily support established business activities, GitHub provides capabilities that span different stages of software development. Users need to understand individual features and how they work together in development workflows.
-
-Its documentation combines product-oriented groupings, task-oriented navigation, and a shared content model.
+Where Stripe's users mostly arrive with an established business activity, GitHub's capabilities run across different stages of development. Users have to understand individual features and how they work together, and the documentation answers with product-based groupings, task-based navigation, and a shared content model.
 
 ### Discover documentation through product and topic groupings
 
-The GitHub Docs homepage organizes content into areas such as:
+The GitHub Docs homepage sorts content into areas such as:
 
 - Get started
 - Collaborative coding
@@ -90,9 +85,7 @@ The GitHub Docs homepage organizes content into areas such as:
 - Developers
 - Community
 
-These groupings combine product- and feature-oriented areas, such as GitHub Copilot, with broader activities, such as collaborative coding and project management.
-
-This gives users multiple entry points based on what they want to explore.
+Some of those areas are products or features, such as GitHub Copilot. Others are activities, such as collaborative coding and project management. Users get an entry point whichever way they think about the work.
 
 ### A consistent documentation hierarchy
 
@@ -126,34 +119,13 @@ GitHub Actions
 
 The hierarchy accommodates different information needs, from understanding concepts to performing tasks and troubleshooting problems.
 
-### Task-oriented organization within product areas
+### Task-based organization within product areas
 
-GitHub's documentation is not organized solely around its content hierarchy. Categories and map topics also group articles around features and user activities.
+The content hierarchy is not the only organizing principle. Categories and map topics also group articles around features and user activities. For example, users may need to create a pull request, configure a workflow, manage repository permissions, or secure a repository. Each of those is a task, not a feature.
 
-For example, users may need to create pull requests, configure workflows, manage repository permissions, or secure repositories.
+The hierarchy says where an article belongs. Task navigation says how someone finds it.
 
-The distinction is important: the hierarchy defines where content belongs, while task-oriented navigation helps users find relevant information.
 
-### A shared content model
-
-GitHub also defines content types that guide how individual articles are written and structured:
-
-- Concepts
-- Reference
-- How-to
-- Troubleshooting
-- Release notes
-- Get started
-- Quickstart
-- Tutorial
-
-These types describe an article's purpose rather than its position in the navigation hierarchy.
-
-For example, a documentation area might include conceptual articles explaining how a feature works, procedural articles showing how to configure it, and reference articles listing available options.
-
-Shared content conventions help maintain a consistent reading experience across documentation areas and make content easier to maintain.
-
-**The underlying principle:** GitHub combines a consistent content structure with task-oriented organization to help users understand and use capabilities across a broad development ecosystem.
 
 ## Comparing the two approaches
 
@@ -172,8 +144,6 @@ These are differences in emphasis, not mutually exclusive approaches. Both sites
 
 ## How product characteristics influence documentation architecture
 
-The following observations are interpretations based on the products and their publicly available documentation, not claims about the companies' internal design decisions.
-
 ### Users' starting points influence information architecture
 
 Stripe users often start with an established business requirement, such as accepting payments or managing subscriptions. Documentation can help them connect that requirement to the appropriate product and integration guidance.
@@ -186,23 +156,23 @@ This makes it useful to organize GitHub documentation around both individual cap
 
 ### Product complexity influences content organization
 
-Both products have extensive feature sets, but their capabilities relate to one another differently.
+Both products have large feature sets. What differs is how the features relate.
 
-Stripe's products support different payment and financial operations. Users need to understand which products and APIs support their integration requirements.
+Stripe's products cover separate payment and financial operations, so users need to work out which products and APIs match their integration requirements.
 
-GitHub's features can be interconnected within broader development workflows. Users may need to understand not only individual features but also how they interact.
+GitHub's features can be interconnected within broader development workflows, so users need to understand both the features and how they interact.
 
-A consistent documentation hierarchy is particularly useful here because it gives users a predictable way to navigate different product areas.
+A consistent hierarchy helps here: it gives users a predictable route through product areas.
 
 ### Documentation must support discovery and learning
 
-Users can have different information needs:
+Users arrive with different needs:
 
 - **Discovery:** Identifying the relevant product, feature, or solution.
 - **Understanding:** Learning concepts, relationships, and technical behavior.
-- **Execution:** Following instructions and references to complete tasks.
+- **Execution:** Following instructions and references to complete a task.
 
-Product-based or task-based navigation alone cannot address all three needs. They work best when combined with a suitable content model and clear article structure.
+Neither navigation style covers all three on its own. Both work better with a suitable content model and a clear article structure.
 
 ## Trade-offs in documentation organization
 
@@ -236,31 +206,7 @@ There is no universally best way to organize developer documentation. Each appro
 - A large number of tasks can make navigation difficult to maintain.
 - Feature-focused exploration may be less direct.
 
-### A consistent content model
-
-**Advantages**
-
-- Establishes shared conventions for organizing and writing documentation.
-- Creates a predictable experience across documentation areas.
-- Supports collaboration between writers and subject-matter experts.
-- Makes documentation easier to review and maintain at scale.
-
-**Limitations**
-
-- A rigid model may not suit every product or feature.
-- Too many content types or hierarchy levels can introduce unnecessary complexity.
-- Consistency requires ongoing governance and review.
-
 The goal is not to choose one approach and apply it everywhere. It is to understand users' information needs and select an organizational structure that supports them.
-
-## Lessons for technical writers
-
-The comparison offers several practical lessons:
-
-- **Understand users before designing the hierarchy.** Find out how they approach the product and what they want to accomplish.
-- **Combine product- and task-oriented navigation when needed.** This is particularly useful when a product has multiple interconnected capabilities.
-- **Distinguish information architecture from content models.** Information architecture defines how content is organized and navigated. A content model defines content types, their purposes, and writing conventions.
-- **Explain relationships between capabilities.** When features work together, documentation should help users understand how they fit into broader workflows.
 
 ---
 
