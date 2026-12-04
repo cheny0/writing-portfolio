@@ -1,9 +1,10 @@
 ---
-title: "How product characteristics influence documentation needs"
-slug: "how-product-characteristics-influence-documentation-needs"
+title: "How product characteristics influence documentation content types"
+description: "Different products may emphasize tutorials, how-to guides, concepts, and references to different degrees."
+slug: "how-product-characteristics-influence-documentation-content-types"
 ---
 
-# How product characteristics influence documentation needs
+# How product characteristics influence documentation content types
 
 > **AI-assisted content**
 >
@@ -11,9 +12,7 @@ slug: "how-product-characteristics-influence-documentation-needs"
 
 Not all products need the same balance of documentation. Some require extensive explanations of underlying concepts, while others rely more heavily on task-oriented guides or technical references.
 
-The Diátaxis framework identifies four types of documentation: tutorials, how-to guides, explanations (concepts), and references. These categories describe different user needs, but they also provide a useful way to examine how product characteristics influence documentation requirements.
-
-Rather than treating these as mutually exclusive product categories, we can look at which type of documentation tends to dominate for different kinds of products and why.
+Diátaxis splits documentation into four types: tutorials, how-to guides, explanations (concepts), and references. The four describe different user needs, and they also give a way to look at what drives a product's documentation requirements. We can look at which type of documentation tends to dominate for different kinds of products and why.
 
 ## Products with complex underlying concepts need more explanations
 
@@ -26,7 +25,7 @@ Examples include:
 - Machine learning frameworks
 - Networking and communication protocols
 
-Users need to understand the underlying concepts before they can use these products effectively. They may need to learn the terminology, understand component relationships, and develop a mental model of how the system works.
+Users need to understand the underlying concepts before they can use these products effectively. That means learning the terminology, seeing how the components relate, and building a mental model of how the system works.
 
 For example, someone learning Kubernetes needs to understand concepts such as clusters, nodes, pods, and the control plane. These concepts explain how the different parts of the system relate to one another and provide the foundation for understanding individual operations.
 
@@ -89,20 +88,9 @@ Examples include:
 
 Users often consult these references while working on a task. They need precise information about available functionality rather than a guided learning experience.
 
-For example, an API reference might document:
-- Available endpoints and HTTP methods.
-- Request parameters.
-- Response schemas.
-- Authentication requirements.
-- Error codes.
-
-The quality of reference documentation depends heavily on accuracy, completeness, consistency, and ease of information retrieval.
-
-**The primary documentation need is looking up information:** helping users find precise details about the product's functionality.
-
 ## Product characteristics influence the balance of documentation types
 
-The relationship between product characteristics and documentation needs can be summarized as follows:
+The four cases line up like this:
 
 | Product characteristics | Dominant documentation type | Primary user need |
 |---|---|---|
@@ -111,15 +99,13 @@ The relationship between product characteristics and documentation needs can be 
 | Established use cases and workflows | How-to guides | Accomplish |
 | Extensive exposed functionality | References | Look up |
 
-This classification provides a starting point for thinking about documentation requirements. However, it should not be interpreted as a fixed mapping between product categories and documentation types.
-
-Two additional factors can significantly influence the balance.
+The mapping is a starting point, not a fixed rule for product categories. Other factors can significantly influence the balance. For example:
 
 ### Product maturity
 
 An early-stage product introducing a new technical approach may require substantial conceptual documentation and tutorials. Users need to understand what the product does, how it works, and how to get started.
 
-As the product matures, its use cases and workflows may become more established. Documentation may consequently place greater emphasis on how-to guides and references that support users implementing specific solutions.
+Once the use cases and workflows settle, the emphasis can shift toward how-to guides and references for people implementing specific solutions.
 
 This is not necessarily a linear progression. New features, architectural changes, or emerging use cases can introduce new conceptual and learning requirements.
 
@@ -134,19 +120,15 @@ Consider a cloud service:
 - Experienced developers may need how-to guides to implement specific integrations.
 - Developers working with its APIs may frequently consult references to look up parameters and response schemas.
 
-Documentation needs therefore depend not only on what a product does, but also on what its users already know and what they are trying to accomplish.
+So the balance depends on what the product does, what its users already know, and what they are trying to accomplish.
 
 ## Implications for documentation architecture
 
-Understanding these relationships can help documentation teams make more informed decisions about content planning and information architecture.
-
 Instead of starting with a predefined set of documentation categories, consider the following questions:
 
-1. **What do users need to understand?** How complex is the product's underlying architecture, terminology, and conceptual model?
-2. **What do users need to learn?** Does the product introduce unfamiliar technologies or workflows that require guided practice?
-3. **What do users need to accomplish?** Are there established use cases and tasks that users repeatedly perform?
-4. **What information do users need to look up?** How much functionality, configuration, and technical detail needs to be documented?
+1. What do users need to understand? How complex is the product's underlying architecture, terminology, and conceptual model?
+2. What do users need to learn? Does the product introduce unfamiliar technologies or workflows that require guided practice?
+3. What do users need to accomplish? Are there established use cases and tasks that users repeatedly perform?
+4. What information do users need to look up? How much functionality, configuration, and technical detail needs to be documented?
 
 The answers can help determine which documentation types deserve greater attention and how they should be organized.
-
-Ultimately, the goal is not to fit a product into a documentation category. It is to understand the knowledge and tasks users need support with, then build a documentation structure that reflects those needs.
