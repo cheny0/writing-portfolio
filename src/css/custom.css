@@ -25,12 +25,156 @@
   --ifm-font-family-monospace: 'JetBrains Mono', ui-monospace, SFMono-Regular,
     'SF Mono', Menlo, Consolas, monospace;
 
-  --ifm-heading-font-weight: 600;
+  --ifm-heading-font-weight: 700;
   --ifm-heading-line-height: 1.25;
-  --ifm-line-height-base: 1.7;
+  --ifm-line-height-base: 1.65;
   --ifm-code-font-size: 92%;
 
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
+}
+
+/* ---------------------------------------------------------------------------
+   Type scale, taken from the DocSearch documentation reference
+   (docsearch.algolia.com/docs/what-is-docsearch/), measured in the browser.
+
+   That site sets a 15px root, so its rem values land on: 3rem = 45px titles,
+   2rem = 30px section headings, .86rem = 12.9px sidebar, .78rem = 11.7px
+   contents list. The root is repeated here so the same rem values produce the
+   same pixels; font families are unchanged. Top navigation is the one departure
+   (see the .navbar__link rule below): the reference's 12.3px is too small here.
+--------------------------------------------------------------------------- */
+
+html {
+  font-size: 15px;
+}
+
+:root {
+  --ifm-h1-font-size: 3rem;
+  --ifm-h2-font-size: 2rem;
+  --ifm-h3-font-size: 1.25rem;
+}
+
+/* The reference collapses the two heading steps below 576px. */
+@media screen and (max-width: 576px) {
+  :root {
+    --ifm-h1-font-size: 2rem;
+    --ifm-h2-font-size: 1.5rem;
+  }
+}
+
+/* Sidebar: one 12.9px block, 500 for links, 600 for the active item and
+   for category labels. */
+.menu {
+  font-size: 0.86rem;
+}
+
+.menu__link {
+  font-weight: 500;
+}
+
+.menu__link--active,
+.menu__link--sublist {
+  font-weight: 600;
+}
+
+/* On-page contents list. */
+.table-of-contents {
+  font-size: 0.78rem;
+}
+
+/* Top navigation links. Above the reference's .82rem (12.3px), which read as too
+   small at this width; set to the body size so the nav sits at 15px. */
+.navbar__link {
+  font-size: 1rem;
+}
+
+/* Social links in the navbar are icon-only, so they need a 36px hit target
+   rather than the text padding of .navbar__link. The navbar item wrapper adds
+   its own 11.25px padding per side, which made the gap between the two icons
+   twice the gap before the theme toggle; the padding is removed and the three
+   controls are spaced by a single gap on the container. */
+.navbar__items--right {
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Scoped with :has so a future text link on the right keeps its own padding. */
+.navbar__items--right > .navbar__item:has(.navbar__social-link) {
+  padding: 0;
+}
+
+.navbar__social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin: 0;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+/* Match the theme toggle to the same 36px square so all three controls sit on
+   one rhythm. The toggle is a div wrapper around a button, hence the attribute
+   selector — its class name is hashed on every build. */
+.navbar__items--right > [class*='colorModeToggle'] {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+.navbar__items--right [class*='colorModeToggle'] .clean-btn {
+  width: 100%;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 24px is larger than the 20px social glyphs; 20px keeps the row even. */
+.navbar__items--right [class*='colorModeToggle'] svg {
+  width: 20px;
+  height: 20px;
+}
+
+.navbar__social-link:hover {
+  color: var(--ifm-color-primary);
+  background-color: var(--ifm-color-emphasis-200);
+  text-decoration: none;
+}
+
+.navbar__social-link svg {
+  display: block;
+}
+
+/* The label is only shown in the mobile drawer, where an icon on its own would
+   be an unlabelled row between text links. */
+.navbar__social-label {
+  display: none;
+}
+
+/* In the mobile drawer the same markup sits in the menu list, where a circular
+   button would look out of place; render it as a normal row with its label. */
+.navbar-sidebar .navbar__social-link {
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--ifm-global-radius);
+  gap: 0.5rem;
+  justify-content: flex-start;
+  color: var(--ifm-menu-color);
+  font-size: 1rem;
+}
+
+/* Slightly smaller than the desktop icon so it does not overpower the 15px label. */
+.navbar-sidebar .navbar__social-link svg {
+  width: 18px;
+  height: 18px;
+}
+
+.navbar-sidebar .navbar__social-label {
+  display: inline;
 }
 
 [data-theme='dark'] {
