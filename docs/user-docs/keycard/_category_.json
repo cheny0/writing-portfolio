@@ -1,7 +1,7 @@
 {
   "label": "Keycard",
   "position": 2,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
     "type": "generated-index",
     "title": "Keycard",
