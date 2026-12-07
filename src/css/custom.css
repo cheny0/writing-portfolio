@@ -222,3 +222,20 @@ html {
 article header div.margin-vert--md:has(time) {
   display: none;
 }
+
+/* Blog articles have no sidebar, so the theme hands the article column nine
+   twelfths of the page — around 130 characters per line at 15px. Cap it at a
+   readable measure and centre it against the contents list, rather than
+   letting the prose run edge to edge beside a 220px column. */
+html.blog-post-page .container > .row {
+  justify-content: center;
+  column-gap: 2.5rem;
+}
+
+html.blog-post-page main.col--9 {
+  /* The theme keeps col--offset-1 here; with no sidebar the offset plus
+     centred flex leaves the pair visibly off to the right. */
+  margin-left: 0;
+  flex: 0 1 50rem;
+  max-width: 50rem;
+}

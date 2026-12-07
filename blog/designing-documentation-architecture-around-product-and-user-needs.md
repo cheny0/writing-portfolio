@@ -1,6 +1,8 @@
 ---
 title: "Designing documentation architecture around product and user needs"
 description: "A framework for thinking about documentation architecture."
+category: "IA"
+date: 2026-12-03T12:52:44+08:00
 slug: "designing-documentation-architecture-around-product-and-user-needs"
 ---
 
