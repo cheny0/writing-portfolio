@@ -9,10 +9,7 @@ I'm a technical writer based in China. I write user and developer documentation
 for open source software, using a docs as code workflow alongside distributed,
 multinational teams.
 
-I write user and developer documentation for open source software. My work has
-covered wallet apps, a hardware wallet, messaging applications, and a
-distributed-systems stack covering blockchain, storage, and messaging protocols,
-for audiences ranging from first-time users to developers and node operators.
+I write user and developer documentation for open source software. My work has covered the crypto wallet, hardware wallet, messaging app, and blockchain tech stack space for audiences ranging from non-technical users to developers and node operators.
 
 ## How I work
 
@@ -25,7 +22,7 @@ type.
 
 For user documentation, design files are my primary source. I also test the
 product myself and confirm details with subject matter experts. For developer
-documentation, engineers usually provide a written draft, which I restructure
+documentation, engineers usually provide written materials, which I restructure
 and edit; I then test against the product and go back to the engineers for
 anything missing.
 
