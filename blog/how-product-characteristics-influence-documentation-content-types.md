@@ -1,6 +1,8 @@
 ---
 title: "How product characteristics influence documentation content types"
 description: "Different products may emphasize tutorials, how-to guides, concepts, and references to different degrees."
+category: "IA"
+date: 2026-12-03T13:58:55+08:00
 slug: "how-product-characteristics-influence-documentation-content-types"
 ---
 

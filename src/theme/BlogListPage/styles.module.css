@@ -1,0 +1,144 @@
+/**
+ * Blog index rows. Sizes are set against the site's 15px root and the
+ * DocSearch type scale in src/css/custom.css, so the index keeps the same
+ * rhythm as the docs pages.
+ */
+
+.heading {
+  margin-bottom: 1.75rem;
+}
+
+.index {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.entry {
+  position: relative;
+  display: grid;
+  /* The number column hugs the widest number, so the digits sit at the page's
+     left edge instead of floating inside a fixed-width column. */
+  grid-template-columns: max-content minmax(0, 1fr) auto;
+  column-gap: 1.5rem;
+  align-items: baseline;
+  /* The inline padding is cancelled by the margins so the hover background
+     runs slightly past the text without widening the container. */
+  margin: 0 -0.75rem;
+  padding: 1.35rem 0.75rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  transition: background-color 0.15s ease;
+}
+
+.entry:hover {
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+.number {
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  text-align: right;
+  /* emphasis-700 clears 4.5:1 on white; emphasis-600 does not. */
+  color: var(--ifm-color-emphasis-700);
+  transition: color 0.15s ease;
+}
+
+.body {
+  min-width: 0;
+}
+
+.title {
+  margin: 0 0 0.35rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  transition: color 0.15s ease;
+}
+
+.link {
+  color: var(--ifm-heading-color);
+}
+
+/* Stretch the title link over the whole row, so clicking the summary or the
+   empty space opens the article instead of only the title text. */
+.link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.entry:hover .title,
+.entry:hover .number {
+  color: var(--ifm-color-primary);
+}
+
+.summary {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.category {
+  justify-self: end;
+  align-self: baseline;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 2px;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Narrow screens: the label shares the first line with the number, and the
+   title and summary take the full width beneath, so a long title is not
+   squeezed into the space left over by the label. */
+@media screen and (max-width: 768px) {
+  .heading {
+    margin-bottom: 1.25rem;
+  }
+
+  .entry {
+    grid-template-columns: max-content minmax(0, 1fr);
+    grid-template-areas:
+      'number label'
+      'body body';
+    column-gap: 0.75rem;
+    row-gap: 0.4rem;
+    margin: 0 -0.5rem;
+    padding: 1rem 0.5rem;
+  }
+
+  .number {
+    grid-area: number;
+    font-size: 0.75rem;
+  }
+
+  .body {
+    grid-area: body;
+  }
+
+  .title {
+    font-size: 1.15rem;
+  }
+
+  .summary {
+    font-size: 0.95rem;
+  }
+
+  .category {
+    grid-area: label;
+    justify-self: end;
+    align-self: center;
+    padding: 0.15rem 0.4rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.06em;
+  }
+}

@@ -74,6 +74,14 @@ const config: Config = {
         },
         blog: {
           showReadingTime: false,
+          // The index already lists every post, so repeating them in a
+          // "Recent posts" column on each article just narrows the reading
+          // column. 0 drops the sidebar; articles keep the on-page contents list.
+          blogSidebarCount: 0,
+          // The index lists titles and summaries, never an inlined post body,
+          // so the truncate marker has nothing to shorten. Without this the
+          // build warns about every post that lacks one.
+          onUntruncatedBlogPosts: 'ignore',
         },
         theme: {
           customCss: './src/css/custom.css',
@@ -86,11 +94,6 @@ const config: Config = {
     image: 'img/social-card.png',
     colorMode: {
       respectPrefersColorScheme: true,
-    },
-    blog: {
-      sidebar: {
-        groupByYear: false,
-      },
     },
     navbar: {
       title: 'Chen Yang',
